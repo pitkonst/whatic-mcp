@@ -1,0 +1,28 @@
+{
+  "name": "@whatic/mcp",
+  "version": "0.1.0",
+  "description": "Local stdio MCP proxy for the whatic.io remote MCP server",
+  "type": "module",
+  "bin": {
+    "whatic-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.10.0"
+  },
+  "license": "MIT"
+}
