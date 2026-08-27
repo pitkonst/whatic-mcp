@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.whatic/datasheets",
+  "title": "Whatic IC Datasheets",
+  "description": "IC datasheet search: parametric part finding, spec lookup, price comparison — grounded in real PDFs.",
+  "websiteUrl": "https://whatic.io/mcp-docs",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whatic.io/mcp"
+    }
+  ]
+}

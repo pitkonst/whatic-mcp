@@ -1,0 +1,43 @@
+{
+  "manifest_version": "0.3",
+  "name": "whatic-mcp",
+  "display_name": "Whatic IC Datasheets",
+  "version": "0.1.0",
+  "description": "Local stdio MCP proxy for the whatic.io remote MCP server: IC datasheet search, parametric part finding, spec lookup, price comparison.",
+  "author": {
+    "name": "whatic.io",
+    "url": "https://whatic.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pitkonst/whatic-mcp"
+  },
+  "homepage": "https://whatic.io",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/dist/index.js"],
+      "env": {
+        "WHATIC_MCP_URL": "${user_config.remote_url}"
+      }
+    }
+  },
+  "user_config": {
+    "remote_url": {
+      "type": "string",
+      "title": "Remote MCP server URL",
+      "description": "Advanced: override the whatic MCP server endpoint. Leave as default unless pointing at a local or staging server.",
+      "required": false,
+      "default": "https://whatic.io/mcp"
+    }
+  },
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18"
+    }
+  },
+  "keywords": ["mcp", "ic", "electronics", "datasheet", "whatic"]
+}

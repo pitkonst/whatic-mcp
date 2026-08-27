@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whatic": {
+      "command": "npx",
+      "args": ["-y", "@whatic/mcp"]
+    }
+  }
+}
